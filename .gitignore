@@ -1,0 +1,6 @@
+# Personal data stays on your computer: generated files and the prompt log are uploaded by hand on the dashboard.
+sortie/*
+!sortie/.gitkeep
+prompt.log
+node_modules/
+.DS_Store
