@@ -6,7 +6,13 @@ affrontez des événements de marché en créant vos propres **agents** et **ski
 
 Tableau de bord : **https://ligue.148-113-156-66.sslip.io**
 
-## Démarrer (3 commandes)
+## Démarrer
+
+1. Sur votre **Bureau**, créez un dossier **GameCode**.
+2. Ouvrez un terminal **dans ce dossier** :
+   - **Windows** : ouvrez GameCode, cliquez dans la barre d'adresse, tapez `cmd`, puis Entrée ;
+   - **Mac** : `Cmd + Espace` → « Terminal », puis tapez `cd ~/Desktop/GameCode`.
+3. Tapez, une ligne à la fois :
 
 ```bash
 git clone https://github.com/athena-bits/ligue-des-agents.git
@@ -14,20 +20,21 @@ cd ligue-des-agents
 claude
 ```
 
-Puis tapez :
+4. Dans Claude Code, tapez :
 
 ```
 start
 ```
 
-L'**Examinateur** vous pose des questions, une à la fois. Répondez honnêtement : il n'y a pas de mauvaise réponse.
+L'**Examinateur** vous pose 3 chapitres de questions **à choix** (flèches ↑ ↓ puis Entrée ; « Autre » pour écrire
+votre propre réponse). Environ 10 minutes : **vos réponses décident des offres que vous recevrez.**
 À la fin :
 1. il écrit vos fichiers dans `sortie/` ;
 2. il vous montre un prompt qui crée vos deux premiers agents : **copiez-collez-le vous-mêmes** ;
 3. déposez sur le [tableau de bord](https://ligue.148-113-156-66.sslip.io) : les fichiers de `sortie/`, les deux
    agents de `.claude/agents/` et `prompt.log`.
 
-Ensuite, à chaque manche, le tableau de bord affiche un événement et un **prompt à coller dans Claude Code**.
+Aux séances suivantes : rouvrez le terminal dans `GameCode/ligue-des-agents` et tapez `claude`.
 
 ## Comprendre le dossier
 
