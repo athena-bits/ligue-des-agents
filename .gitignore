@@ -4,3 +4,7 @@ sortie/*
 prompt.log
 node_modules/
 .DS_Store
+# Local to each player: agent memories and the MCP servers they installed.
+.claude/agent-memory/
+.claude/agent-memory-local/
+.mcp.json

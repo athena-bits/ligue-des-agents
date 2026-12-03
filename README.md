@@ -36,6 +36,15 @@ votre propre réponse). Environ 10 minutes : **vos réponses décident des offre
 
 Aux séances suivantes : rouvrez le terminal dans `GameCode/ligue-des-agents` et tapez `claude`.
 
+## Votre équipe d'agents et votre boîte à outils
+
+- Un agent se crée **une fois** et se **réutilise** : « Utilise l'agent `mon-agent` pour… » ou `@agent-mon-agent`.
+  Avec `memory: project`, il **apprend** de chaque mission sans qu'on touche à son fichier.
+- À chaque manche, vous pouvez demander à Claude de **créer une skill**, de **chercher un projet open source** sur
+  GitHub (il l'audite avant), et noter vos liens dans `sortie/liens.md`.
+- Skills fournies : `installer-power-bi` (Windows), `installer-playwright` (Claude pilote un navigateur),
+  `tableau-de-bord-html` (graphiques pour les investisseurs, Windows et Mac).
+
 ## Comprendre le dossier
 
 | Élément | À quoi ça sert |
